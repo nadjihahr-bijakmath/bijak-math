@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bijak Campur: Tanduk Rusa dan Kawan Baik</title>
+<meta name="claude:search" content="Permainan matematik untuk kanak-kanak 6 hingga 10 tahun belajar tambah melebihi 10. Pilih mod Tanduk Rusa, Kawan Baik atau Cabaran, kemudian isi langkah demi langkah dengan papan nombor. Berwarna-warni dan sesuai untuk tablet atau telefon.">
+<style>
+:root{--bg:#fff8ec;--card:#ffffff;--ink:#2b2b3a;--mut:#6b6b80;--pri:#e8742a;--sec:#2a9d8f;--ter:#7b5ea7;--ok:#2e9e5b;--bad:#d64545;--line:#f0dfc6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1b24;--card:#2a2733;--ink:#f3eefb;--mut:#aaa3bd;--pri:#f08c4a;--sec:#4cc2b3;--ter:#a58be0;--ok:#5ccf8a;--bad:#f27a7a;--line:#3d3948}}
+:root[data-theme="dark"]{--bg:#1d1b24;--card:#2a2733;--ink:#f3eefb;--mut:#aaa3bd;--pri:#f08c4a;--sec:#4cc2b3;--ter:#a58be0;--ok:#5ccf8a;--bad:#f27a7a;--line:#3d3948}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif}
+.app{max-width:520px;margin:0 auto;padding:16px}
+h1{margin:8px 0 4px;font-size:2rem;text-align:center}
+.sub{text-align:center;color:var(--mut);margin:0 0 20px}
+button{font:inherit;color:inherit;cursor:pointer;border:0}
+.big{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:18px;border-radius:20px;color:#fff;font-size:1.2rem;text-align:left;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.big small{display:block;font-size:.9rem;opacity:.9;margin-top:2px}
+.big span{font-size:2.2rem}
+.a{background:#d9641c}.b{background:#1f8579}.c{background:#6b4d96}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.top button{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:8px 14px;font-size:1rem}
+#badge{font-weight:bold}#score{font-weight:bold;font-size:1.1rem}
+.prog{display:flex;gap:6px;margin-bottom:12px}
+.prog i{flex:1;height:8px;border-radius:4px;background:var(--line)}
+.prog i.on{background:var(--pri)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;text-align:center}
+#expr{font-size:2.6rem;font-weight:bold}
+#done{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px;min-height:30px}
+.chip{background:var(--bg);border:2px solid var(--sec);border-radius:999px;padding:4px 12px;font-size:.95rem}
+#ask{margin:16px 0 8px;text-align:center;font-size:1.3rem;font-weight:bold}
+#disp{margin:0 auto 6px;width:110px;height:64px;line-height:64px;text-align:center;font-size:2.4rem;font-weight:bold;background:var(--card);border:3px solid var(--pri);border-radius:16px}
+#disp.shake{animation:sh .35s}
+@keyframes sh{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+#fb{min-height:48px;text-align:center;font-size:1.05rem;font-weight:bold;padding:4px 8px}
+#fb.ok{color:var(--ok)}#fb.bad{color:var(--bad)}
+#pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#pad button{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:16px;padding:14px 0;font-size:1.8rem;font-weight:bold}
+#pad button:active{transform:translateY(2px)}
+#pad.pick{grid-template-columns:1fr 1fr}
+#pad.pick button{font-size:3rem;padding:26px 0;border-color:var(--ter)}
+#end{text-align:center}
+#end .trophy{font-size:4rem}
+#end .big{justify-content:center;text-align:center}
+.d{background:#a86a00}
+#learn{text-align:center}
+#lchips{display:flex;gap:8px;justify-content:center;margin:12px 0}
+#lchips button{width:44px;height:48px;border-radius:14px;background:var(--card);border:2px solid var(--line);font-size:1.4rem;font-weight:bold}
+#lchips button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+#lhands{display:flex;align-items:flex-end;justify-content:center;gap:4px}
+.lab{color:var(--mut);margin-bottom:4px}
+.num{font-size:2rem;font-weight:bold}
+.plus{font-size:2.2rem;padding-bottom:50px}
+#leq{font-size:2.6rem;font-weight:bold;margin-top:8px}
+#ltxt{color:var(--mut);margin:4px 0 8px}
+.e{background:#2a6fb0}
+#rain{text-align:center}
+#rsvg{width:100%;height:auto;display:block}
+#rsvg [data-n]{cursor:pointer}
+#rtxt{font-size:1.5rem;font-weight:bold;margin:6px 0 4px;min-height:40px}
+#rsub{color:var(--mut);min-height:24px;margin-bottom:6px}
+</style></head>
+<body><div class="app">
+<section id="home">
+<h1>🦌 Bijak Campur</h1>
+<p class="sub">Belajar tambah melebihi 10 dengan Tanduk Rusa dan Kawan Baik</p>
+<button class="big d" id="learnBtn"><span>🖐️</span><div><b>Belajar Tanduk Rusa</b><small>Lihat jari tangan kanan dan kiri</small></div></button>
+<button class="big e" id="rainBtn"><span>🌈</span><div><b>Pelangi Kawan Baik</b><small>Pasangan nombor yang jumlahnya 10</small></div></button>
+<button class="big a" data-m="tr"><span>🦌</span><div><b>Tanduk Rusa</b><small>Pecah kepada Lima dan Baki</small></div></button>
+<button class="big b" data-m="kb"><span>🤝</span><div><b>Kawan Baik</b><small>Besar, kawan baik, kemudian tolak</small></div></button>
+<button class="big c" data-m="mix"><span>🏆</span><div><b>Cabaran</b><small>Campur kedua-dua kaedah</small></div></button>
+</section>
+<section id="play" hidden>
+<div class="top"><button id="back">← Menu</button><span id="badge"></span><span id="score">⭐ 0</span></div>
+<div class="prog" id="prog"></div>
+<div class="card"><div id="expr"></div><div id="done"></div></div>
+<div id="ask"></div><div id="disp"></div><div id="fb"></div><div id="pad"></div>
+</section>
+<section id="learn" hidden>
+<div class="top"><button id="lback">← Menu</button><b>Belajar Tanduk Rusa</b><span></span></div>
+<p class="sub">Pilih nombor untuk lihat jarinya</p>
+<div id="lchips"></div>
+<div class="card"><div id="lhands"></div><div id="leq"></div><div id="ltxt"></div></div>
+<button class="big a" id="lplay" style="justify-content:center;margin-top:14px"><b>Cuba main</b></button>
+</section>
+<section id="rain" hidden>
+<div class="top"><button id="rback">← Menu</button><b>Pelangi Kawan Baik</b><span></span></div>
+<p class="sub">Ketuk satu nombor untuk lihat kawan baiknya</p>
+<div class="card"><svg id="rsvg" viewBox="0 0 360 216" role="img" aria-label="Pelangi pasangan nombor yang jumlahnya 10"></svg><div id="rtxt"></div><div id="rsub"></div></div>
+<button class="big b" id="rplay" style="justify-content:center;margin-top:14px"><b>Cuba main Kawan Baik</b></button>
+</section>
+<section id="end" hidden>
+<div class="trophy">🏆</div><h1>Hebat!</h1>
+<p class="sub" id="res"></p>
+<button class="big a" id="again" style="justify-content:center"><b>Main lagi</b></button>
+<button class="big b" id="menu" style="justify-content:center"><b>Menu</b></button>
+</section>
+</div>
+<script>
+let m,q,si=0,n=0,stars=0,mx=0,tries=0,buf='',lock=false;
+const $=id=>document.getElementById(id),R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const TOTAL=5;
+function show(id){['home','play','end','learn','rain'].forEach(x=>$(x).hidden=x!==id)}
+function mk(){
+  let a,b,k=m;
+  if(m==='tr'){do{a=R(5,9);b=R(5,9)}while(a+b<11)}
+  else{do{a=R(2,9);b=R(2,9)}while(a+b<11);if(m==='mix')k=(a>=5&&b>=5&&Math.random()<.5)?'tr':'kb'}
+  const t=a+b,s=[];
+  if(k==='tr'){
+    s.push({s:'Baki '+a,q:'Baki bagi '+a+' ialah?',v:a-5,h:a+' = 5 + '+(a-5)+'. Tangan kanan 5 jari, tangan kiri '+(a-5)+' jari.'});
+    s.push({s:'Baki '+b,q:'Baki bagi '+b+' ialah?',v:b-5,h:b+' = 5 + '+(b-5)+'. Tangan kanan 5 jari, tangan kiri '+(b-5)+' jari.'});
+    s.push({s:'Jumlah Baki',q:'Baki '+(a-5)+' + '+(b-5)+' = ?',v:t-10,h:'Tambah dua baki tadi.'});
+    s.push({s:'Jumlah Lima',q:'Lima + Lima = ?',v:10,h:'5 + 5 = 10, satu puluh.'});
+    s.push({s:'Jawapan',q:'10 + '+(t-10)+' = ?',v:t,h:'Letak 1 di puluh dan '+(t-10)+' di sa.'});
+  }else{
+    const big=Math.max(a,b),sm=Math.min(a,b),f=10-big;
+    s.push({s:'Besar',q:'Yang mana lebih besar?',pick:[a,b],v:big,h:'Pilih nombor yang paling besar.'});
+    s.push({s:'Kawan baik '+big,q:'Kawan baik bagi '+big+' ialah?',v:f,h:big+' + ? = 10'});
+    s.push({s:sm+' − '+f,q:sm+' − '+f+' = ?',v:sm-f,h:'Tolak '+f+' daripada '+sm+'.'});
+    s.push({s:'Jawapan',q:'Tambah 1 di puluh. Jawapan akhir?',v:t,h:'1 di puluh dan '+(sm-f)+' di sa.'});
+  }
+  return{a,b,k,steps:s};
+}
+function next(){
+  if(n>=TOTAL){return end()}
+  n++;q=mk();si=0;tries=0;buf='';lock=false;
+  $('fb').textContent='';$('fb').className='';
+  $('badge').textContent=q.k==='tr'?'🦌 Tanduk Rusa':'🤝 Kawan Baik';
+  $('prog').innerHTML=Array.from({length:TOTAL},(_,i)=>'<i class="'+(i<n?'on':'')+'"></i>').join('');
+  render();
+}
+function render(){
+  const st=q.steps[si];
+  $('expr').textContent=q.a+' + '+q.b+' = ?';
+  $('done').innerHTML=q.steps.slice(0,si).map(x=>'<span class="chip">'+x.s+' = <b>'+x.v+'</b></span>').join('');
+  $('ask').textContent=st.q;
+  $('score').textContent='⭐ '+stars;
+  const pad=$('pad');
+  if(st.pick){
+    $('disp').style.display='none';pad.className='pick';
+    pad.innerHTML=st.pick.map(v=>'<button data-v="'+v+'">'+v+'</button>').join('');
+  }else{
+    $('disp').style.display='block';$('disp').textContent=buf||'?';pad.className='';
+    pad.innerHTML=[1,2,3,4,5,6,7,8,9].map(d=>'<button data-v="'+d+'">'+d+'</button>').join('')+'<button data-k="del">⌫</button><button data-v="0">0</button><span></span>';
+  }
+}
+function check(v){
+  if(lock)return;
+  const st=q.steps[si];
+  if(v===st.v){
+    if(!tries)stars++;
+    mx++;tries=0;buf='';si++;
+    if(si>=q.steps.length){
+      lock=true;$('score').textContent='⭐ '+stars;
+      $('fb').textContent='Betul! '+q.a+' + '+q.b+' = '+(q.a+q.b)+' 🎉';$('fb').className='ok';
+      setTimeout(next,1400);
+    }else{$('fb').textContent='Betul! ⭐';$('fb').className='ok';render()}
+  }else{
+    tries++;buf='';
+    $('fb').textContent=(tries>1?'Petunjuk: '+st.h:'Cuba lagi ya!');$('fb').className='bad';
+    const d=$('disp');d.classList.remove('shake');void d.offsetWidth;d.classList.add('shake');
+    d.textContent='?';
+  }
+}
+function press(v){
+  const st=q.steps[si];
+  if(st.pick){check(+v);return}
+  buf+=v;
+  if(buf.length>=String(st.v).length){const x=+buf;$('disp').textContent=buf;check(x)}
+  else $('disp').textContent=buf;
+}
+function end(){
+  show('end');
+  $('res').textContent='Kamu dapat '+stars+' bintang daripada '+mx+'. Terus berlatih!';
+}
+function start(k){m=k;n=0;stars=0;mx=0;show('play');next()}
+function hand(n,right){
+  let f='';
+  for(let i=0;i<5;i++){
+    const up=right||i>=5-n;
+    f+='<rect x="'+(12+i*20)+'" y="'+(up?18:64)+'" width="16" height="'+(up?66:22)+'" rx="8"/>';
+  }
+  return '<svg viewBox="0 0 116 146" width="140" height="176" aria-hidden="true" style="fill:#f2b98f;stroke:var(--ink);stroke-width:3">'+f+'<rect x="8" y="76" width="100" height="62" rx="20"/></svg>';
+}
+function learn(v){
+  const r=v-5;
+  $('lhands').innerHTML='<div><div class="lab">Tangan kiri</div>'+hand(r,false)+'<div class="num">'+r+'</div></div><div class="plus">+</div><div><div class="lab">Tangan kanan</div>'+hand(5,true)+'<div class="num">5</div></div>';
+  $('leq').textContent=v+' = 5 + '+r;
+  $('ltxt').textContent='Tangan kanan 5 jari, tangan kiri '+r+' jari.';
+  document.querySelectorAll('#lchips button').forEach(b=>b.classList.toggle('on',+b.dataset.n===v));
+}
+$('lchips').innerHTML=[5,6,7,8,9,10].map(v=>'<button data-n="'+v+'">'+v+'</button>').join('');
+$('lchips').onclick=e=>{const b=e.target.closest('button');if(b)learn(+b.dataset.n)};
+$('learnBtn').onclick=()=>{show('learn');learn(6)};
+$('lback').onclick=()=>show('home');
+$('lplay').onclick=()=>start('tr');
+function rain(sel){
+  const C=['#e5484d','#f08a24','#e6b800','#2fa84f','#7b5ea7'],X=i=>20+(i-1)*40;
+  const key=sel?Math.min(sel,10-sel):0;
+  let s='';
+  for(let i=1;i<=5;i++){
+    const xs=X(i),xe=X(10-i),rx=(xe-xs)/2;
+    const d=i===5?'M165 172 A15 15 0 1 1 195 172':'M'+xs+' 172 A'+rx+' '+(rx*.9)+' 0 0 1 '+xe+' 172';
+    s+='<path d="'+d+'" fill="none" stroke="'+C[i-1]+'" stroke-width="9" stroke-linecap="round" opacity="'+(!key||key===i?1:.2)+'"/>';
+  }
+  for(let n=1;n<=9;n++){
+    const k=Math.min(n,10-n),hit=sel&&(n===sel||n===10-sel);
+    s+='<g data-n="'+n+'"><circle cx="'+X(n)+'" cy="194" r="17" style="fill:'+(hit?C[k-1]:'var(--card)')+';stroke:'+C[k-1]+';stroke-width:3"/><text x="'+X(n)+'" y="201" text-anchor="middle" font-size="20" font-weight="bold" style="fill:'+(hit?'#fff':'var(--ink)')+'">'+n+'</text></g>';
+  }
+  $('rsvg').innerHTML=s;
+  $('rtxt').textContent=sel?sel+' + '+(10-sel)+' = 10':'';
+  $('rsub').textContent=sel?(sel===5?'5 dan 5 saling berkawan baik.':'Kawan baik '+sel+' ialah '+(10-sel)+'.'):'';
+}
+$('rsvg').onclick=e=>{const g=e.target.closest('[data-n]');if(g)rain(+g.dataset.n)};
+$('rainBtn').onclick=()=>{show('rain');rain(0)};
+$('rback').onclick=()=>show('home');
+$('rplay').onclick=()=>start('kb');
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>start(b.dataset.m));
+$('back').onclick=()=>show('home');
+$('menu').onclick=()=>show('home');
+$('again').onclick=()=>start(m);
+$('pad').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.k==='del'){buf=buf.slice(0,-1);$('disp').textContent=buf||'?'}
+  else if(b.dataset.v!==undefined)press(b.dataset.v);
+};
+document.addEventListener('keydown',e=>{
+  if($('play').hidden||lock||q.steps[si].pick)return;
+  if(/^[0-9]$/.test(e.key))press(e.key);
+  else if(e.key==='Backspace'){buf=buf.slice(0,-1);$('disp').textContent=buf||'?'}
+});
+</script></body></html>
